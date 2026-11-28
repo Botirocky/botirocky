@@ -66,9 +66,9 @@
   <img src="https://img.shields.io/github/stars/Botirocky?style=for-the-badge&logo=github&label=Stars&color=2EA043" alt="Stars" />
 </p>
 
-<!-- A github-readme-stats kártyák ide jönnének, de a nyilvános szolgáltatás
-     gyakran nem elérhető (503), és a törött kép csúnya. Ha egyszer stabil lesz,
-     elég kivenni a kommentből:
+<!-- The github-readme-stats cards would go here, but the public service
+     is often down (503) and a broken image looks bad. Once it is stable,
+     just uncomment this:
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Botirocky&show_icons=true&hide_border=true&bg_color=00000000&title_color=2EA043&icon_color=2EA043&text_color=808080" alt="GitHub stats" />
