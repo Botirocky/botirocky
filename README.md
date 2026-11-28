@@ -1,4 +1,6 @@
-<h1 align="center">Hi there 👋 I'm Boti</h1>
+<p align="center">
+  <img src="assets/header.svg" width="800" alt="Hi, I'm Boti" />
+</p>
 
 <p align="center">
   <em>Hobby programmer · Arch user · annoying Skid 😠 · <code>1984-∞</code></em>
@@ -11,6 +13,11 @@
 ---
 
 ### About me
+
+<p align="center">
+  <img src="assets/terminal.svg" width="800" alt="terminal" />
+</p>
+
 
 - 🧑‍💻 My name is **Boti** and I'm just a hobby programmer — I'm still learning, every single day.
 - 🤝 I want to help others, especially with the subjects I found difficult to learn on my own.
@@ -44,13 +51,16 @@
 
 | Project | What it is |
 |---|---|
-| 🌐 [**Botond megint a neten**](https://github.com/Botirocky/Botond-megint-a-neten) | My personal website — retro terminal style. [Live here.](https://botirocky.github.io/Botond-megint-a-neten/) |
-| 🛒 [**oxigen-keszletezo**](https://github.com/Botirocky/oxigen-keszletezo) | An Excel-based cash register for a real shoe shop. Barcode scanner, admin panel, automatic backups and self-updating. |
-| 📈 [**ai-crypto-tracker**](https://github.com/Botirocky/ai-crypto-tracker) | Crypto asset tracker and analyser. |
-| 🐧 [**Arch-Linux-setup**](https://github.com/Botirocky/Arch-Linux-setup) | My Arch setup, because I *will* reinstall again. |
-| 🎵 [**Music-player**](https://github.com/Botirocky/Music-player) | A web music player. |
-| 🎮 [**games-by-botond-and-bence**](https://github.com/Botirocky/games-by-botond-and-bence) | Small browser games made with a friend. |
-| ☀️ [**sun-earth**](https://github.com/Botirocky/sun-earth) | Sun–Earth visualisation in the browser. |
+| 🔔 [**kozgaz-fm**](https://github.com/Botirocky/kozgaz-fm) | School bell system and break-time radio with QR song requests, lyrics filter and a Raspberry Pi OS. Runs in a real school. |
+| 🛒 [**oxigen-keszletezo**](https://github.com/Botirocky/oxigen-keszletezo) | Excel-based cash register for a real shoe shop. Barcode scanner, admin panel, automatic backups and self-updating. |
+| 🕶️ [**shade**](https://github.com/Botirocky/shade) | Private desktop browser on WebKitGTK: a disposable identity per tab, tracker blocking, Tor mode. |
+| ⚙️ [**br-config**](https://github.com/Botirocky/br-config) | Configuration hub for Windows and Linux: drivers, app installs, tuning. |
+| 🐬 [**botirocky-fw**](https://github.com/Botirocky/botirocky-fw) | My Flipper Zero firmware based on Momentum, with a full hacker theme. More in [flipper-zero](https://github.com/Botirocky/flipper-zero). |
+| 🤖 [**kovacs**](https://github.com/Botirocky/kovacs) | My own local coding AI agent on Ollama, standard library only. |
+| 🔥 [**asm-tuz**](https://github.com/Botirocky/asm-tuz) | File-sharing web server and a fire effect in pure x86-64 assembly, no libc. |
+| 🏠 [**homelab**](https://github.com/Botirocky/homelab) | My home server rack: installer, own Debian distro, terminal dashboard, ESP32/Pico gadgets. |
+| 📈 [**ai-crypto-tracker**](https://github.com/Botirocky/ai-crypto-tracker) | Desktop asset analyst with indicators and ML forecasts. |
+| 🌐 [**Botond megint a neten**](https://github.com/Botirocky/Botond-megint-a-neten) | My personal website. [Live here.](https://botondmegintaneten.hu) |
 
 ---
 
@@ -65,6 +75,11 @@
   <img src="https://img.shields.io/github/followers/Botirocky?style=for-the-badge&logo=github&label=Followers&color=2EA043" alt="Followers" />
   <img src="https://img.shields.io/github/stars/Botirocky?style=for-the-badge&logo=github&label=Stars&color=2EA043" alt="Stars" />
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Botirocky/botirocky/output/snake-dark.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Botirocky/botirocky/output/snake.svg" />
+</picture>
 
 <!-- The github-readme-stats cards would go here, but the public service
      is often down (503) and a broken image looks bad. Once it is stable,

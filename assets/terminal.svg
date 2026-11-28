@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300">
+  <style>
+    .t{font-family:'JetBrains Mono','Fira Code',Consolas,monospace;font-size:15px;fill:#c9d1d9}
+    .p{fill:#2ea043}.d{fill:#8b949e}.a{fill:#58a6ff}
+    .ln{opacity:0;animation:show 16s infinite}
+    @keyframes show{0%{opacity:0}2%,88%{opacity:1}92%,100%{opacity:0}}
+    .cur{animation:blink 1s step-end infinite}
+    @keyframes blink{50%{opacity:0}}
+  </style>
+  <rect width="800" height="300" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <rect width="800" height="32" rx="10" fill="#161b22"/>
+  <rect y="22" width="800" height="10" fill="#161b22"/>
+  <circle cx="22" cy="16" r="6" fill="#ff5f56"/><circle cx="42" cy="16" r="6" fill="#ffbd2e"/><circle cx="62" cy="16" r="6" fill="#27c93f"/>
+  <text class="t d" x="400" y="21" text-anchor="middle">boti@cachyos: ~</text>
+  <g class="t">
+    <text class="ln" x="20" y="62" style="animation-delay:.2s"><tspan class="p">boti@cachyos</tspan>:~$ whoami</text>
+    <text class="ln" x="20" y="84" style="animation-delay:.9s"><tspan class="d">hobby programmer · student · Hungary</tspan></text>
+    <text class="ln" x="20" y="114" style="animation-delay:1.8s"><tspan class="p">boti@cachyos</tspan>:~$ picloud --all</text>
+    <text class="ln" x="20" y="136" style="animation-delay:2.6s"><tspan class="a">●</tspan> picloud   RPi 4 · 25/25 containers · 55 °C   <tspan class="p">OK</tspan></text>
+    <text class="ln" x="20" y="158" style="animation-delay:3.0s"><tspan class="a">●</tspan> nagy      x86 · Debian 13 · self-hosted AI   <tspan class="p">OK</tspan></text>
+    <text class="ln" x="20" y="188" style="animation-delay:4.0s"><tspan class="p">boti@cachyos</tspan>:~$ ls ~/projects</text>
+    <text class="ln" x="20" y="210" style="animation-delay:4.8s">kozgaz-fm  shade  br-config  botirocky-fw  kovacs</text>
+    <text class="ln" x="20" y="232" style="animation-delay:5.2s">oxigen-keszletezo  ai-crypto-tracker  asm-tuz  homelab</text>
+    <text class="ln" x="20" y="262" style="animation-delay:6.2s"><tspan class="p">boti@cachyos</tspan>:~$ <tspan class="cur">█</tspan></text>
+  </g>
+</svg>

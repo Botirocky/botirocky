@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150">
+  <style>
+    .bg{fill:#0d1117}
+    .t{font-family:'JetBrains Mono','Fira Code',Consolas,monospace;fill:#2ea043}
+    .big{font-size:40px;font-weight:700}
+    .small{font-size:18px;fill:#8b949e}
+    #clip1 rect{animation:type1 2.4s steps(17,end) .3s both}
+    @keyframes type1{from{width:0}to{width:440px}}
+    .cur{animation:blink 1s step-end infinite}
+    @keyframes blink{50%{opacity:0}}
+    .l{opacity:0;animation:cycle 12s infinite}
+    .l2{animation-delay:4s}
+    .l3{animation-delay:8s}
+    @keyframes cycle{0%{opacity:0;transform:translateY(8px)}4%,30%{opacity:1;transform:translateY(0)}34%,100%{opacity:0;transform:translateY(-8px)}}
+    .scan{fill:#2ea043;opacity:.05;animation:scan 4s linear infinite}
+    @keyframes scan{from{transform:translateY(-20px)}to{transform:translateY(150px)}}
+  </style>
+  <rect class="bg" width="800" height="150" rx="12"/>
+  <rect class="scan" width="800" height="18"/>
+  <defs><clipPath id="clip1"><rect x="180" y="20" height="60" width="0"/></clipPath></defs>
+  <text class="t big" x="180" y="66" clip-path="url(#clip1)">Hi, I'm Boti 👋</text>
+  <rect class="cur" x="600" y="36" width="16" height="36" fill="#2ea043"/>
+  <g transform="translate(400 112)" text-anchor="middle">
+    <text class="t small l l1">$ hobby programmer, learning every day</text>
+    <text class="t small l l2">$ I use Arch btw (CachyOS + Hyprland)</text>
+    <text class="t small l l3">$ home servers · ESP32 · Flipper Zero</text>
+  </g>
+</svg>
